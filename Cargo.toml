@@ -1,0 +1,19 @@
+[package]
+name = "neco-funcgraph"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+license = "MIT"
+description = "Typed function definitions, applications, parameter bindings, and versioned finite function graphs"
+repository = "https://github.com/barineco/neco-funcgraph"
+readme = "README.md"
+documentation = "https://docs.rs/neco-funcgraph"
+keywords = ["function-graph", "typed", "parameters", "revisions", "data-model"]
+categories = ["data-structures"]
+
+[lib]
+path = "src/lib.rs"
+
+[features]
+default = ["std"]
+std = []
